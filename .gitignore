@@ -1,0 +1,8 @@
+data/
+warehouse/
+target/
+logs/
+evidence/
+dbt_packages/
+__pycache__/
+.venv/
